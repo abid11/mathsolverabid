@@ -9,7 +9,7 @@ export const ARTICLES_PART_2: Article[] = [
       'Convert smoothly between fractions, decimals, and percentages and solve real-world percentage problems like 15% of 200 with clear worked examples.',
     category: 'Arithmetic',
     readTime: '6 min read',
-    publishedDate: '2026-02-18',
+    publishedDate: '2026-12-28',
     excerpt:
       'Three ways of writing the exact same proportion. Learn fast mental conversions, exact decimal tricks, and reliable percentage formulas.',
     relatedSlugs: [
@@ -151,7 +151,7 @@ export const ARTICLES_PART_2: Article[] = [
       'Discover practical self-checking strategies—back-substitution, estimation, inverse operations, and unit checks—to catch careless maths errors fast.',
     category: 'Study Skills',
     readTime: '6 min read',
-    publishedDate: '2026-02-25',
+    publishedDate: '2026-12-28',
     excerpt:
       'Turn extra minutes at the end of a test into rescued marks by checking your answers with a different method than the one you used to solve them.',
     relatedSlugs: [
@@ -272,7 +272,7 @@ export const ARTICLES_PART_2: Article[] = [
       'Learn how exponents, negative powers, fractional exponents, and square roots work with clear rules, index laws, and worked examples.',
     category: 'Arithmetic',
     readTime: '7 min read',
-    publishedDate: '2026-03-04',
+    publishedDate: '2026-12-28',
     excerpt:
       'Understand repeated multiplication, the essential laws of exponents, why anything to the power zero equals 1, and how square roots reverse squaring.',
     relatedSlugs: [
@@ -404,7 +404,7 @@ export const ARTICLES_PART_2: Article[] = [
       'Learn SOH CAH TOA, how to label right-angled triangles, exact special-angle values, and degrees vs radians with clear worked examples.',
     category: 'Trigonometry',
     readTime: '7 min read',
-    publishedDate: '2026-03-11',
+    publishedDate: '2026-12-28',
     excerpt:
       'A clear, visual introduction to sine, cosine, and tangent ratios, right-triangle side naming, and why checking degrees vs radians matters.',
     relatedSlugs: [
@@ -542,7 +542,7 @@ export const ARTICLES_PART_2: Article[] = [
       'Prepare effectively for maths exams with active problem solving, spaced revision, error logs, and smart time-management strategies.',
     category: 'Study Skills',
     readTime: '6 min read',
-    publishedDate: '2026-03-18',
+    publishedDate: '2026-12-28',
     excerpt:
       'Stop rereading highlighted notes that fade overnight. Use proven practice habits to build calm recall, speed, and fewer careless errors on exam day.',
     relatedSlugs: [

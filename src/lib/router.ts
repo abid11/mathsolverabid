@@ -32,9 +32,13 @@ export function navigateTo(to: string, options?: { replace?: boolean; hash?: str
   }
 }
 
-export function usePathname(): string {
+export function usePathname(initialPath?: string): string {
   const [pathname, setPathname] = useState<string>(() =>
-    typeof window !== 'undefined' ? normalizePath(window.location.pathname) : '/'
+    initialPath !== undefined
+      ? normalizePath(initialPath)
+      : typeof window !== 'undefined'
+        ? normalizePath(window.location.pathname)
+        : '/'
   );
 
   useEffect(() => {

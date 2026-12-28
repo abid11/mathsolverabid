@@ -10,8 +10,8 @@ import { ContactPage } from './pages/ContactPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { navigateTo, usePathname } from './lib/router';
 
-export default function App() {
-  const pathname = usePathname();
+export default function App({ initialPath }: { initialPath?: string } = {}) {
+  const pathname = usePathname(initialPath);
   const [prefillExpr, setPrefillExpr] = useState<string | undefined>(undefined);
   const [focusTrigger, setFocusTrigger] = useState(0);
 

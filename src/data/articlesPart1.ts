@@ -9,7 +9,7 @@ export const ARTICLES_PART_1: Article[] = [
       'Learn how to solve one-step, two-step, and multi-step linear equations with clear worked examples, balancing rules, and fast checking methods.',
     category: 'Algebra',
     readTime: '6 min read',
-    publishedDate: '2026-01-12',
+    publishedDate: '2026-12-27',
     excerpt:
       'Master the balancing method for linear equations from simple two-step problems to equations with brackets and variables on both sides.',
     relatedSlugs: [
@@ -152,7 +152,7 @@ export const ARTICLES_PART_1: Article[] = [
       'Understand the quadratic formula, the discriminant b² − 4ac, and how to find two real roots, repeated roots, or complex roots with step-by-step examples.',
     category: 'Algebra',
     readTime: '7 min read',
-    publishedDate: '2026-01-19',
+    publishedDate: '2026-12-27',
     excerpt:
       'Break down ax² + bx + c = 0 using the quadratic formula, learn what the discriminant reveals before you calculate, and practise three distinct cases.',
     relatedSlugs: [
@@ -291,7 +291,7 @@ export const ARTICLES_PART_1: Article[] = [
       'Learn why 12*(3+4)^2 equals 588 and not 7056. Master PEMDAS and BODMAS rules with clear worked examples and left-to-right tie-breaking.',
     category: 'Arithmetic',
     readTime: '6 min read',
-    publishedDate: '2026-01-27',
+    publishedDate: '2026-12-27',
     excerpt:
       'Stop losing marks to ambiguous arithmetic. Learn the exact priority hierarchy of parentheses, exponents, multiplication/division, and addition/subtraction.',
     relatedSlugs: [
@@ -415,7 +415,7 @@ export const ARTICLES_PART_1: Article[] = [
       'Turn confusing maths word problems into simple equations using a repeatable five-step translation framework with realistic worked examples.',
     category: 'Problem Solving',
     readTime: '7 min read',
-    publishedDate: '2026-02-04',
+    publishedDate: '2026-12-27',
     excerpt:
       'Learn how to strip out filler text, define your variable cleanly, translate everyday phrases into algebra, and verify your answer in context.',
     relatedSlugs: [
@@ -539,7 +539,7 @@ export const ARTICLES_PART_1: Article[] = [
       'Spot the most common algebra errors—distributing negatives, squaring binomials, cancelling terms incorrectly, and dropping signs—and learn quick fixes.',
     category: 'Algebra',
     readTime: '7 min read',
-    publishedDate: '2026-02-11',
+    publishedDate: '2026-12-27',
     excerpt:
       'Most lost marks in algebra come from a handful of repeatable slips rather than hard concepts. Learn how to catch and eliminate every one of them.',
     relatedSlugs: [
